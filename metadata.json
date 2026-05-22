@@ -1,0 +1,6 @@
+{
+  "name": "Belajar Aksara",
+  "description": "Interactive Javanese Script (Aksara Jawa/Jawi) portal featuring handwriting correction, lesson materials, quizzes, and class history tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
